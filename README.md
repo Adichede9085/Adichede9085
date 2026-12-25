@@ -12,6 +12,7 @@ My work projects are private to clients, so the repositories here are university
 
 | Project | What it does |
 |---|---|
+| [Leukemia detection](https://github.com/Adichede9085/multi-model-leukemia-detection) | Compares six models on blood-smear images. The best, VGG16, reached 96.6% test accuracy. Team project, with a book chapter accepted for publication. |
 | [Twitter sentiment analysis](https://github.com/Adichede9085/twitter-sentiment-analysis) | Cleans and classifies about 72,000 tweets with TF-IDF and logistic regression. |
 | [Stock price prediction](https://github.com/Adichede9085/stock-price-prediction-lstm) | An LSTM on 43 years of Apple prices, checked against a simple baseline. |
 | [Liver patient data](https://github.com/Adichede9085/liver-disease-eda) | Exploratory analysis, clustering and regression on 30,691 records. |
